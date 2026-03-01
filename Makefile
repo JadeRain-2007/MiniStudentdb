@@ -6,7 +6,7 @@ TARGET=studentdb
 SRCS=$(wildcard src/*.cpp)
 
 $(TARGET): $(SRCS)
-$(CXX) $(CXXFLAGS) $^ -o $@ $(LIBS)
+	$(CXX) $(CXXFLAGS) $^ -o $@ $(LIBS)
 
 clean:
-rm -f $(TARGET)
+	rm -f $(TARGET)
